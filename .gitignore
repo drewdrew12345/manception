@@ -1,0 +1,41 @@
+# Xcode
+*.xcodeproj/
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+*.xcworkspace/
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+*.xcscmblueprint
+*.xcscheme
+
+# Build
+build/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Dependencies
+Pods/
+Carthage/Build/
+.build/
+.swiftpm/
+
+# OS
+.DS_Store
+*.swp
+*~.nib
+*.pbxuser
+
+# Secrets
+*.xcconfig
+!Shared.xcconfig
+Secrets.swift
+
+# Misc
+*.playground
+timeline.xctimeline
+playground.xcworkspace
